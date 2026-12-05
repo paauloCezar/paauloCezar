@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">My name is Paulo, I'm a brazilian Software Engineering student focused on backend development and building scalable, well-structured systems.<br><br>I enjoy understanding not just how systems work, but why they are designed that way. Applying clean architecture, best practices, and performance-oriented thinking.</p>
+<p data-importer="text" align="left">My name is Paulo, I'm a brazilian Software Engineering student focused on backend and AI development and building scalable, well-structured systems.<br><br>I enjoy understanding not just how systems work, but why they are designed that way. Applying clean architecture, best practices, and performance-oriented thinking.</p>
 
 ###
 
