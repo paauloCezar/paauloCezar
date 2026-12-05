@@ -29,7 +29,7 @@
 
 ###
 
-<p data-importer="text" align="left">✨ Developing applications since 2023.<br>📈 Professional Experiences: I am currently studying software engineering in college and looking for an opportunity in the job market.<br>📚 I'm currently learning C, SQL, Networks and Java<br>🎯 Goals: to work in another country and advance to a senior position</p>
+<p data-importer="text" align="left">✨ Developing applications since 2023.<br>📈 Professional Experiences: I am currently studying software engineering in college and looking for an opportunity in the job market.<br>📚 I'm currently learning C, SQL, Networks and Java<br>🎯 Goals: to work in another country and advance to a senior position<br>🌎 Languages: English - Brazilian Portuguese</p>
 
 ###
 
@@ -49,6 +49,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
 </div>
 
 ###
