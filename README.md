@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=800&color=00FFFF&center=true&vCenter=true&width=600&lines=paauloCezar;Software+&+AI+Engineering" />
+</p>
+
+
 <h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
 
 ###
@@ -8,8 +13,8 @@
 
 <div data-importer="socials" align="left">
   <a href="www.linkedin.com/in/paaulocézar" title="LinkedIn"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"/>
-  <a href="https://wa.me/5541996877013" title="WhatsApp"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"/>
-     <a href="https://paulomendonca.dev"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a><br>
+  <a href="https://wa.me/5541996877013" title="WhatsApp"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"/><br><br>
+     <a href="https://paulomendonca.dev"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a><br><br>
 </div>
 
 <p align="left">
