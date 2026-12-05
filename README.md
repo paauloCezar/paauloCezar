@@ -6,11 +6,11 @@
 
 ###
 
-<p align="left">
-  <a href="www.linkedin.com/in/paaulocézar" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://wa.me/5541996877013" title="WhatsApp"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-  <a href="https://paulomendonca.dev"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-</p>
+<div data-importer="socials" align="left">
+  <a href="www.linkedin.com/in/paaulocézar" title="LinkedIn"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"/>
+  <a href="https://wa.me/5541996877013" title="WhatsApp"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"/>
+     <a href="https://paulomendonca.dev"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a><br>
+</div>
 
 <p align="left">
   <img src="https://img.shields.io/badge/AI%20Engineer-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
